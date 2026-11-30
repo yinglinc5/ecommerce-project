@@ -94,6 +94,7 @@ margin: 1rem;
     margin: 2rem;
     padding: 1.8rem;
     border-radius: 1.5rem;
+    padding-bottom: 1rem;
 }
 .cartcard h1{
 font-size: 2rem;
@@ -114,9 +115,10 @@ padding-left: 5rem;
 
 }
 .remove{
-height: 3rem;
+height: 4rem;
 text-align: center;
-font-size: 4rem;
+font-size: 1rem;
+text-align: start;
 padding: 1rem;
 background-color: #f7d3b3;
 border: 2px solid #d39b75;
@@ -124,6 +126,32 @@ text-decoration: none;
 border-radius: 1.5rem;
 color: #350609;
 font-family: "Gelasio", serif;
-margin: 1rem;
-align-content: end;
+margin: 3rem;
+
+}
+.filter{
+    width: 50%;
+    height: 6rem;
+    display: flex;
+    flex-direction: row;
+    background-color: #350609;
+    color: #f7d3b3;
+    margin: 2rem;
+    padding: 1.8rem;
+    border-radius: 1.5rem;
+    padding-bottom: 1rem;
+}
+.fliterb{
+height: 4rem;
+text-align: center;
+font-size: 1.8rem;
+text-align: start;
+padding: 1rem;
+background-color: #f7d3b3;
+border: 2px solid #d39b75;
+text-decoration: none;
+border-radius: 1.5rem;
+color: #350609;
+font-family: "Gelasio", serif;
+margin: 1rem;   
 }

@@ -215,7 +215,20 @@ const buttons = document.querySelectorAll(".btn");
     <button class="remove">-</button>
     </div>`,);
     }
-    
+
+function filter(genere){
+document.querySelectorAll(".card").forEach((card) => {
+    let gen = card.getAttribute("id");
+    if( genere === gen || gen === "All"){
+    card.style.display = "";
+    } else{
+     card.style.display = "none";
+    }
+})
+
+}
+
+
    
     
 
