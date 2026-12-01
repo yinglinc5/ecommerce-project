@@ -92,20 +92,23 @@ margin: 1rem;
     background-color: #350609;
     color: #f7d3b3;
     margin: 2rem;
-    padding: 1.8rem;
+    padding: 1rem;
     border-radius: 1.5rem;
     padding-bottom: 1rem;
 }
 .cartcard h1{
 font-size: 2rem;
 padding-left: 5rem;
+margin: 1rem;
 }
 .cartcard h5{
 font-size: 2rem;
+margin: 1rem;
 }
 .cartcard h3{
 font-size: 2rem;
 padding-left: 5rem;
+margin: 1rem;
 }
 .total h6{
     font-size: 4rem;
@@ -115,18 +118,18 @@ padding-left: 5rem;
 
 }
 .remove{
-height: 4rem;
 text-align: center;
-font-size: 1rem;
-text-align: start;
+font-size: 3rem;
 padding: 1rem;
+padding-bottom: 1rem;
 background-color: #f7d3b3;
 border: 2px solid #d39b75;
 text-decoration: none;
-border-radius: 1.5rem;
+border-radius: 1.8rem;
 color: #350609;
 font-family: "Gelasio", serif;
-margin: 3rem;
+margin-left: 3rem;
+
 
 }
 .filter{
