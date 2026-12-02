@@ -176,7 +176,7 @@ function inject(books){
     container.insertAdjacentHTML(
     "beforeend",
     `<div class="card" data-item="${books.name}">
-    <div class="item-name" id= ${books.genere}>
+    <div class="item-name" id= ${books.genre}>
     <h2>${books.name}</h2>
     </div>
     <div class="card-content">
@@ -214,41 +214,25 @@ const buttons = document.querySelectorAll(".btn");
     <h1>| $${item.price}</h1>
     <button class="remove">-</button>
     </div>`,);
-    }
-const remove = document.querySelectorAll(".remove")
+    const remove = document.querySelectorAll(".remove")
 const cartcard = document.querySelectorAll(".cartcard")
-/* function removeFromCart(remove){ */
 remove.forEach((remove) =>remove.addEventListener("click", function(removing){
-removing.target.closest(cartcard);
-cartcard.style.display = "none"
+removing.target.closest(".cartcard");
+
 }
 )
 )
+    }
 
-function filter(genere){
-document.querySelectorAll(".card").forEach((card) => {
+const filters = document.querySelectorAll(".filterb")
+document.querySelectorAll(".card").forEach((card) =>
+    filters.forEach((filters) => filters.addEventListener("click", function(filter){
+    filter.target.closest(".filterb")
     let gen = card.getAttribute("id");
-    if( genere === gen || gen === "All"){
+    if( genre === gen || gen === "All"){
     card.style.display = "";
     } else{
      card.style.display = "none";
-    }
-})
-
-}
-
-
-
-   
-    
-
-
+    }} ))
+)
 console.log(cart);
-
-// total price thing
-/* for(let i = 0; i < cart.length; i++){
-    cart[i,]
-};
-
- */
-/* console.log(event.target.closest(".card").getAttribute("item-data")); */
