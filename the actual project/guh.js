@@ -193,8 +193,18 @@ inject(books);
 
 //work in progress :[
 
-
+const totals = document.querySelector(".total");
 let total = 0;
+function findTotal(cart){
+for( let i = 0; i < cart.length; i++){
+    total = cart.price[i] + total;
+}
+totals.insertAdjacentHTML(
+    "beforeend",
+    `<h6>Total: ${total}</h6>`
+)
+}
+
 const buttons = document.querySelectorAll(".btn");
     buttons.forEach((buttons) =>
     buttons.addEventListener("click", function (event){
@@ -217,19 +227,19 @@ const buttons = document.querySelectorAll(".btn");
     const remove = document.querySelectorAll(".remove")
 const cartcard = document.querySelectorAll(".cartcard")
 remove.forEach((remove) =>remove.addEventListener("click", function(removing){
-removing.target.closest(".cartcard");
+removing.target.closest(cartcard);
 
 }
 )
 )
     }
-
+const card = document.querySelectorAll (".card")
 const filters = document.querySelectorAll(".filterb")
 document.querySelectorAll(".card").forEach((card) =>
-    filters.forEach((filters) => filters.addEventListener("click", function(filter){
+    filters.forEach((filter) => filter.addEventListener("click", function(filter){
     filter.target.closest(".filterb")
-    let gen = card.getAttribute("id");
-    if( genre === gen || gen === "All"){
+    let gen = filters.getAttribute("id");
+    if(books.genre.includes(gen) || gen === "All"){
     card.style.display = "";
     } else{
      card.style.display = "none";
