@@ -233,6 +233,7 @@ removing.target.closest(cartcard);
 )
 )
     }
+
 const card = document.querySelectorAll (".card")
 const filters = document.querySelectorAll(".filterb")
 document.querySelectorAll(".card").forEach((card) =>
